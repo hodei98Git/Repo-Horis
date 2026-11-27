@@ -1,16 +1,16 @@
-# RETO · <Horis Company>
+# RETO · Horis Company
 
 <!-- LAB 01: sustituid todo lo que está entre < > y borrad estos comentarios. -->
 
-<Qué problema resuelve el proyecto, para quién y qué partes tiene, en 3-4 frases.>
-
+ RockTheSport resuelve la complejidad administrativa y operativa de gestionar y participar en competiciones deportivas, eliminando procesos manuales y dispersos. Está dirigido tanto a deportistas que buscan apuntarse y gestionar su participación fácilmente, como a organizadores de eventos que necesitan automatizar la logística y el cobro de sus pruebas. Para lograrlo, el proyecto se divide en un portal web de inscripciones y resultados para los atletas, un panel de control con CRM y analítica para los organizadores, y aplicaciones móviles específicas para agilizar el check-in (entrega de dorsales mediante QR) y monitorizar las ventas en tiempo real.
+ 
 ## Equipo
 
-| Integrante | Usuario Git | Responsabilidad principal |
-| --- | --- | --- |
-| <Nombre Apellido> | <@usuario> | <Programación / BBDD / Web / Coordinación> |
-| <Nombre Apellido> | <@usuario> | <...> |
-| <Nombre Apellido> | <@usuario> | <...> |
+| Integrante          | Usuario Git | Responsabilidad principal                  |
+| ------------------- | ----------- | ------------------------------------------ |
+| Ricardo Rueda       | @ikoea-a11y | <Programación / BBDD / Web / Coordinación> |
+| Isaac Cruz          | @ikodt-jpg  | <...>                                      |
+| Hodei Iruretagoiena | @hodei98Git | <...>                                      |
 
 ## Índice de la documentación
 
@@ -26,13 +26,13 @@
 
 <!-- Si vuestro código está en otras carpetas, corregid esta tabla. -->
 
-| Carpeta | Contenido |
-| --- | --- |
-| `programacion/` | Código fuente Java |
-| `bbdd/sql/` | Scripts SQL, numerados por orden de ejecución |
-| `web/` | Páginas HTML y hojas de estilo |
-| `docs/` | Documentación técnica |
-| `evidencias/` | Historiales Git, revisiones y auditoría |
+| Carpeta         | Contenido                                     |
+| --------------- | --------------------------------------------- |
+| `programacion/` | Código fuente Java                            |
+| `bbdd/sql/`     | Scripts SQL, numerados por orden de ejecución |
+| `web/`          | Páginas HTML y hojas de estilo                |
+| `docs/`         | Documentación técnica                         |
+| `evidencias/`   | Historiales Git, revisiones y auditoría       |
 
 ## Cómo empezar
 
@@ -40,12 +40,12 @@
 
 ### Requisitos
 
-| Herramienta | Versión | Para qué |
-| --- | --- | --- |
-| JDK | <21> | Compilar y ejecutar la aplicación |
-| <MySQL / MariaDB> | <8.0> | Base de datos |
-| <Conector JDBC> | <...> | Conexión de Java con la base de datos |
-| Navegador web | Actual | Ver la web |
+| Herramienta       | Versión | Para qué                              |
+| ----------------- | ------- | ------------------------------------- |
+| JDK               | <21>    | Compilar y ejecutar la aplicación     |
+| <MySQL / MariaDB> | <8.0>   | Base de datos                         |
+| <Conector JDBC>   | <...>   | Conexión de Java con la base de datos |
+| Navegador web     | Actual  | Ver la web                            |
 
 ### Orden de puesta en marcha
 
