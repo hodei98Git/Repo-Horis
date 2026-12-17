@@ -1,7 +1,7 @@
 -- =============================================================
 -- 01-esquema.sql · Creación de las tablas
 -- Proyecto: RETO · <Nombre de la organización>
--- SGBD: <MySQL 8 / MariaDB 10>
+-- SGBD: MySQL 8
 -- Ejecución: mysql -u root -p <nombre_bd> < bbdd/sql/01-esquema.sql
 -- =============================================================
 -- LAB 03: sustituid este contenido por vuestro esquema real

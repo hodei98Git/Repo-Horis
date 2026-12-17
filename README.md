@@ -8,9 +8,9 @@
 
 | Integrante          | Usuario Git | Responsabilidad principal                  |
 | ------------------- | ----------- | ------------------------------------------ |
-| Ricardo Rueda       | @ikoea-a11y | <Programación / BBDD / Web / Coordinación> |
-| Isaac Cruz          | @ikodt-jpg  | <...>                                      |
-| Hodei Iruretagoiena | @hodei98Git | <...>                                      |
+| Ricardo Rueda       | @ikoea-a11y | Entornos / Base de Datos                   |
+| Isaac Cruz          | @ikodt-jpg  | Css / Js                                   |
+| Hodei Iruretagoiena | @hodei98Git | Programacion/ Html                         |                                 
 
 ## Índice de la documentación
 
@@ -40,12 +40,12 @@
 
 ### Requisitos
 
-| Herramienta       | Versión | Para qué                              |
-| ----------------- | ------- | ------------------------------------- |
-| JDK               | <21>    | Compilar y ejecutar la aplicación     |
-| <MySQL / MariaDB> | <8.0>   | Base de datos                         |
-| <Conector JDBC>   | <...>   | Conexión de Java con la base de datos |
-| Navegador web     | Actual  | Ver la web                            |
+| Herramienta     | Versión | Para qué                              |
+| --------------- | ------- | ------------------------------------- |
+| JDK             | 21      | Compilar y ejecutar la aplicación     |
+| MySQL           | 8.0     | Base de datos                         |
+| <Conector JDBC> | <...>   | Conexión de Java con la base de datos |
+| Navegador web   | Actual  | Ver la web                            |
 
 ### Orden de puesta en marcha
 
